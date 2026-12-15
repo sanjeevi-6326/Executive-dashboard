@@ -1,0 +1,14 @@
+📊 Executive Dashboard
+
+I designed a one-screen dashboard for a manager (simulated data).
+
+🔹 5 KPIs with targets
+🔹 Clear status: On target, Watch, Alert
+🔹 Trend charts, alerts and next actions
+🚨 Key message: churn 5.6% vs a 4% target
+
+My takeaway: a dashboard should show what needs action, not just numbers.
+
+GitHub: [your repo link]
+
+#Dashboard #DataVisualization #KPI #DataAnalytics #Portfolio #BTech #AIandDS
